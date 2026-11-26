@@ -101,7 +101,7 @@
   const supported = os === "mac" || os === "linux";
   setButtons({
     href: RELEASES_URL,
-    label: supported ? `Baixar para ${OS_NAME[os]}` : "Baixar a Maestria",
+    label: supported ? `Baixar para ${OS_NAME[os]}` : "Baixar o Maestria",
     meta: supported ? "última versão no GitHub" : "macOS e Linux",
     icon: os === "mac" ? "#i-apple" : os === "linux" ? "#i-linux" : "#i-down",
   });
@@ -135,7 +135,7 @@
 
     let note = "";
     if (os === "windows") note = "Ainda não há versão para Windows. Dá para baixar para macOS ou Linux, ou compilar pelo cargo.";
-    else if (os === "ios" || os === "android") note = "A Maestria é um app de desktop, para macOS e Linux.";
+    else if (os === "ios" || os === "android") note = "O Maestria é um app de desktop, para macOS e Linux.";
     else if (linuxArm) note = "O .deb é para x86_64. Em ARM, compile pelo cargo (aba “Pelo cargo” lá embaixo).";
     else if (mine) note = `Versão ${v}${when ? ` · ${when}` : ""}`;
     $$("[data-dl-note]").forEach((el) => { el.textContent = note; });

@@ -1,6 +1,6 @@
 # maestria-site
 
-Site da [Maestria](https://github.com/MatheusPano/MaestrIA-rs), o cockpit para sessões do Claude Code.
+Site do [Maestria](https://github.com/MatheusPano/MaestrIA-rs), o cockpit para sessões do Claude Code.
 
 HTML, CSS e JS puros, sem build. Para ver local:
 
